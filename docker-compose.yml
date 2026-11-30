@@ -1,0 +1,14 @@
+services:
+  grade-backend:
+    build: ./backend
+    container_name: grade-backend
+    ports:
+      - "5000:5000"
+
+  grade-frontend:
+    build: ./frontend
+    container_name: grade-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - grade-backend
