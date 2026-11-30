@@ -12,6 +12,9 @@ A simple full-stack app that calculates a student's total, percentage and grade 
 
 ```
 Student-Grade-Calculator-Docker/
+├── .github/
+│   └── workflows/
+│       └── ci-cd.yml
 ├── backend/
 │   ├── server.js
 │   ├── package.json
@@ -23,6 +26,7 @@ Student-Grade-Calculator-Docker/
 │   ├── nginx.conf
 │   └── Dockerfile
 ├── docker-compose.yml
+├── README.md
 └── .gitignore
 ```
 
